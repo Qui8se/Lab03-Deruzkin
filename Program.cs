@@ -171,9 +171,70 @@
 
 // Задание 1
 
-Console.WriteLine("Введите целое число: ");
-int n = int.Parse(Console.ReadLine());
+// Console.WriteLine("Введите целое число: ");
+// int n = int.Parse(Console.ReadLine());
 
-bool s = n % 2 == 0;
+// bool isEven  = n % 2 == 0;
 
-Console.WriteLine(s);
+// Console.WriteLine(isEven);
+
+
+
+// Задание 2
+
+// Console.WriteLine("Пример 1: ");
+// int n = 3;
+// Console.WriteLine($"На столе яблок: {n++}"); 
+// Console.WriteLine($"А теперь яблок: {n}"); 
+// Console.WriteLine();
+
+
+// Console.WriteLine("Пример 2: ");
+// int s = 2;
+// int total = ++s + 5; 
+// Console.WriteLine($"Всего коробок: {s}");
+// Console.WriteLine($"Итоговая сумма: {total}");
+// Console.WriteLine();
+
+
+// Console.WriteLine("Пример 3: ");
+// int a = 1;
+// if (a-- > 0) 
+// {
+//     Console.WriteLine("Игрок выжил");
+// }
+// Console.WriteLine($"Осталось здоровья: {a}");
+
+
+// x++ cначала отдает старое значение, потом увеличивает.
+// ++x cначала увеличивает, потом отдает новое значение.
+
+
+
+
+
+
+
+// Задание 3
+
+// Console.WriteLine("Введите сумму покупки: ");
+// double purchaseAmount = double.Parse(Console.ReadLine());
+
+// Console.WriteLine("Есть карта постоянного клиента? (1 - да, 0 - нет): ");
+// int cardInput = int.Parse(Console.ReadLine());
+// bool hasCard = (cardInput == 1);
+
+// Console.WriteLine("Введите количество товаров в чеке: ");
+// int itemsCount = int.Parse(Console.ReadLine());
+
+// bool isBigPurchase = purchaseAmount >= 3000;
+// bool isManyItems = itemsCount >= 3;
+
+// bool eligibleForDiscount = (isBigPurchase && isManyItems) || hasCard;
+
+// Console.WriteLine();
+// Console.WriteLine("--- Результаты проверки ---");
+// Console.WriteLine($"Сумма покупки >= 3000: {isBigPurchase}");
+// Console.WriteLine($"Товаров в чеке >= 3: {isManyItems}");
+// Console.WriteLine($"Есть карта постоянного клиента: {hasCard}");
+// Console.WriteLine($"Получает скидку: {eligibleForDiscount}");
